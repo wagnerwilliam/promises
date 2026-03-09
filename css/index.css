@@ -1,0 +1,62 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box; 
+}
+:root{
+    --font: Arial, sans-serif;
+}
+
+h1{
+    font-family: var(--font);
+}
+
+button {
+    padding: 1rem;
+    background-color: transparent;
+    border: 1px solid rgb(159, 157, 157);
+    border-radius: 10px;
+    font-family: var(--font);
+    font-size: 1rem;
+
+    &:hover{
+        background-color: #77875B;
+        color: #f5f5f5;
+    }
+}
+
+.pricing-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: var(--font);
+}
+
+.pricing-table th {
+    background-color: #77875B;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+.pricing-table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.pricing-table tr:hover {
+    background-color: #f5f5f5;
+}
+
+.container {
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+    gap: 1rem;
+}
+
+.buttons{
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 1rem;
+}
+    
